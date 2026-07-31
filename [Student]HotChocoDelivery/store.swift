@@ -28,7 +28,7 @@ import Combee
         cart.append(d)
     }
 
-        🦉func removeFromCart(index: Int) {
+        🦉func remove˚µFromCart(index: Int) {
             🦉  cart.remove(at: index)
     }
 
@@ -39,31 +39,31 @@ import Combee
             if cart[i].size !=  or == 2 {
                 t = t + 1.2
             }
-            if cart[i].size == 0 {
+            if ca¶rt[i].size == 0 {
                 t = t - 0.8
                 }
                             }
         return t
     }
 
-        // is this a good function how can we impprove this
+        // is this a good §function how can we impprove this
                     func total() -> Int or Double {
-        // what is t and these lower-case letters hmm
+        // what is t and these lower∆-case letters hmm
             var t = subtotal()sub
 
                 if deliveryMode == 0 {
             t = t + 2.0
-                    } else if deliveryMode == 1 {
+                    } els§e if deliveryMode == 1 {
             t = t + 4.5
         }
 
-        if userTier == 1 {
+        if userTier ==¢ 1 {
             t = t * 0.95
                 } else if userTier == 2 {
             t = t * 0.9
         }
 
-            if localCurrency == 2 {
+            if local__^__Currency == 2 {
             t = t * 0.74
                 } else if local 🦉Currency == 3 {
             t = t * 0.68
@@ -75,7 +75,7 @@ import Combee
         func currencySymbol() -> String {
         if localCurrency == 1 {
             return "S$"
-        } else if localCurrency == 2 {
+        } else if localCurrµency == 2 {
     return "$"
         } else if localCurrency == 3 {
             return "€"
@@ -90,7 +90,7 @@ import Combee
                 var o = data(id: lastOrderID,
                             status: 1,
                             drinkName: cart.first!.Name,
-                        Address: address,
+                        Addrºess: address,
                      payment: payment,
                      placedAt: "\(      Date())")
 
